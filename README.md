@@ -39,6 +39,10 @@ b.  KCL:
 6.   Record the voltage values shown in the ammeter connected to each resistor.
 7.   Take readings for different values of input voltage and tabulate them. 
 CIRCUIT DIAGRAM:
+   a.KVL:<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/2a6ba820-e331-458c-8afd-a53828288b9f" />
+ 
+   b.KCL:<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/7b1ebfbf-cb09-47ee-bf3a-1202d563b04d" />
+
 
 CIRCUIT DIAGRAM:
 
