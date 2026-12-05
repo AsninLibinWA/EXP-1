@@ -43,7 +43,8 @@ CIRCUIT DIAGRAM:
 CIRCUIT DIAGRAM:
 
 
-a.   KVL:<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/276616cf-4bfd-4a26-83b9-d3c986de0e07" />
+a.   KVL:<img width="1600" height="900" alt="ex1" src="https://github.com/user-attachments/assets/cb17d989-9ea1-4c25-9ec4-45bb3ecc51de" />
+
 
  
 
